@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Torrents](Torrents)
+- [Proxy and TLS](Proxy-and-TLS)
+- [Troubleshooting](Troubleshooting)
+- [Development status](Development-Status)
