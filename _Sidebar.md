@@ -4,3 +4,4 @@
 - [Proxy and TLS](Proxy-and-TLS)
 - [Troubleshooting](Troubleshooting)
 - [Development status](Development-Status)
+- [Release qualification](Release-Qualification)
